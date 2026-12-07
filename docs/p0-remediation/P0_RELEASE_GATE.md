@@ -1,6 +1,6 @@
 # P0 Release Gate
 
-Candidate identity is not final until the remediation changes are committed. Current branch: `fix/p0-release-stabilization`; baseline SHA: `00ccf104400392c4f1b0581f06ac4ddda6947b90`.
+Candidate commit: `a42194cae68d23cfcedcb5ef0aa75dba33706554` (documentation-only binding update follows); current branch: `fix/p0-release-stabilization`; baseline SHA: `00ccf104400392c4f1b0581f06ac4ddda6947b90`.
 
 | Gate | Decision |
 |---|---|
