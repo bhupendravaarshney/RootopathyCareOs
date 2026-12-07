@@ -100,7 +100,7 @@ jobs:
           cache: maven
       - name: Core application verification
         working-directory: backend
-        run: sh mvnw -B -ntp clean verify -DexcludedGroups=compatibility
+        run: sh mvnw -B -ntp clean verify -DexcludedGroups=compatibility -Daether.connector.basic.retryHandler.count=5 -Dmaven.wagon.http.retryHandler.count=5
       - name: Record core backend test count
         id: backend-count
         run: node scripts/generate-qa-evidence.mjs --count-surefire backend/target/surefire-reports >> "$GITHUB_OUTPUT"
@@ -126,7 +126,7 @@ jobs:
           cache: maven
       - name: S3, Object Lock, and ClamAV compatibility verification
         working-directory: backend
-        run: sh mvnw -B -ntp test -Dgroups=compatibility
+        run: sh mvnw -B -ntp test -Dgroups=compatibility -Daether.connector.basic.retryHandler.count=5 -Dmaven.wagon.http.retryHandler.count=5
       - name: Record compatibility test count
         id: compatibility-count
         run: node scripts/generate-qa-evidence.mjs --count-surefire backend/target/surefire-reports >> "$GITHUB_OUTPUT"
