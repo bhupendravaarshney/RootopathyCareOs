@@ -16,7 +16,7 @@
 | npm CRITICAL | 3 | 0 | FIXED — VERIFIED locally |
 | Maven target dependencies | Jackson/Guava/Snappy old floors | Patched floors | FIXED — VERIFICATION PENDING |
 | Trivy source scan | Failed in GitHub run #124 | Not completed locally | FIXED — VERIFICATION PENDING |
-| Trivy image scan | Failed in GitHub run #124 | Timed out initializing local scan | FIXED — VERIFICATION PENDING |
+| Trivy image scan | Failed in GitHub run #124: 6 HIGH, 1 CRITICAL OS findings | Updated official Distroless digest rebuilt; local DB/download analysis timed out | FIXED — VERIFICATION PENDING |
 | CodeQL | Hosted result not available locally | Not rerun | FIXED — VERIFICATION PENDING |
 
 No vulnerability exception, scanner suppression, threshold reduction, or `continue-on-error` change was introduced.

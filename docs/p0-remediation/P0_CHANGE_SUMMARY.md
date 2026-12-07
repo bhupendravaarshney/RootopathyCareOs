@@ -5,6 +5,8 @@
 - `backend/pom.xml`: raised both Jackson generations and the Guava/Snappy managed versions to patched floors without changing application architecture.
 - `frontend/package.json`: raised Vite, ESLint, TypeScript ESLint, and Vitest; pinned patched transitive security floors.
 - `frontend/package-lock.json`: regenerated with npm and validated by clean installation.
+- `frontend/tests/e2e/prototypes.spec.ts`: scoped the duplicate-name heading assertion to the page-level `h1`, fixing the tablet strict-mode failure.
+- `backend/Dockerfile`: refreshed the pinned official Distroless Java 25 Debian 13 runtime digest after Trivy reported fixed OS vulnerabilities in the previous digest.
 - `docs/p0-remediation/*`: added commit-bound audit, register, security/database verification, recovery runbook, UAT report, test report, release gate, and change summary.
 
 ## Regression risk

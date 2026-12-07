@@ -16,7 +16,8 @@
 | Compose contracts | PASS | Default and UAT/scanner config |
 | Compose health smoke | PASS | All seven services healthy; endpoints passed |
 | Browser/Axe | NOT EXECUTED | Requires browser audit run |
-| Trivy source/image | PENDING | Hosted run required; local image scan timed out |
+| Focused Playwright tablet regression | PASS | `live activation and assessment closeout...`: 1 passed |
+| Trivy source/image | PENDING | Runtime digest updated; local vulnerability DB/analysis timed out; hosted run required |
 | CodeQL | NOT EXECUTED | Hosted GitHub security permissions required |
 | Backup/restore | NOT EXECUTED | No owner-approved isolated backup artifacts |
 | Formal clinical UAT | NOT EXECUTED | Requires accountable clinical owner |

@@ -1687,7 +1687,9 @@ test('live activation and assessment closeout expose honest action boundaries', 
   await mockAuthenticatedSession(page);
 
   await page.goto('/#/M1-21');
-  await expect(page.getByRole('heading', { name: 'Review and activate' })).toBeVisible();
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'Review and activate', exact: true }),
+  ).toBeVisible();
   await expect(page.getByText('0 versions')).toBeVisible();
   await expect(page.getByRole('button', { name: /Review.*unavailable/ })).toHaveCount(0);
 
