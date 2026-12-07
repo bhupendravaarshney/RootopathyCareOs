@@ -7,6 +7,7 @@
 - `frontend/package-lock.json`: regenerated with npm and validated by clean installation.
 - `frontend/tests/e2e/prototypes.spec.ts`: scoped the duplicate-name heading assertion to the page-level `h1`, fixing the tablet strict-mode failure.
 - `backend/Dockerfile`: refreshed the pinned official Distroless Java 25 Debian 13 runtime digest after Trivy reported fixed OS vulnerabilities in the previous digest.
+- `frontend/Dockerfile`: refreshed the pinned official Nginx Alpine runtime from 1.30.4 to 1.30.7 after Trivy reported fixed nginx and Alpine OS vulnerabilities.
 - `.github/workflows/quality.yml` and `.github/workflows/security.yml`: added bounded Maven Resolver/Wagon retry settings for transient Maven Central throttling, preserving fail-closed workflow behavior and existing contract checks.
 - `docs/p0-remediation/*`: added commit-bound audit, register, security/database verification, recovery runbook, UAT report, test report, release gate, and change summary.
 
