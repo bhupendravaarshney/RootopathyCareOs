@@ -5,6 +5,7 @@
 | Backend dependency tree | PASS | Remediated Maven tree |
 | Backend image build | PASS | Pinned Java 25 build image |
 | Backend tests | PARTIAL / PENDING | 27 Surefire tests passed before timed execution window; full suite not claimed |
+| Hosted backend verification retry | BLOCKED / PENDING | Compilation passed, but Maven Central returned HTTP 429 while resolving `surefire-junit-platform:3.5.6`; workflow retry flags added, candidate rerun required |
 | Frontend clean install | PASS | `npm ci` |
 | npm audit | PASS | 0 vulnerabilities |
 | TypeScript | PASS | `npm run typecheck` |

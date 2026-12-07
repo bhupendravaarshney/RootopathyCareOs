@@ -42,7 +42,7 @@ jobs:
           cache: maven
       - name: Resolve Maven metadata before offline scanning
         working-directory: backend
-        run: sh mvnw -B -ntp -DskipTests dependency:go-offline
+        run: sh mvnw -B -ntp -DskipTests dependency:go-offline -Daether.connector.basic.retryHandler.count=5 -Dmaven.wagon.http.retryHandler.count=5
       - name: Scan dependencies, secrets, and configuration
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         env:
